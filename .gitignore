@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (large files — download or train locally)
+models/yolo/*.pt
+models/yolo/*.onnx
+models/paddleocr/
+
+# YOLO training outputs
+runs/
+
+# Temporary files
+*.tmp
+temp/
+
+# uv
+uv.lock
+
+# Data exports (keep originals, ignore processed)
+data/dataset/
+data/annotations/
+
+data_images/
+
+# Spec Kit
+.agent/
+.specify/
+spec.md
+plan.md
+tasks.md
+specs/

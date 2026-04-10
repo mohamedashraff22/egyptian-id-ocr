@@ -1,0 +1,3 @@
+# YOLO model weights directory
+# Place best.pt here after training
+# This file is .gitignored — model weights are not tracked in git
